@@ -1,3 +1,4 @@
+// this line of code loads the iostream library, which is used for input and output operations
 #include <iostream>
 
 int main() {
